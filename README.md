@@ -1,12 +1,9 @@
-Here is a professional, portfolio-ready README.md for your project. You can copy-paste this directly into GitHub or a text file.
-
-It highlights not just what the code does, but the engineering decisions you made (the pipeline, the font handling, the error management), which attracts recruiters.
-👁️ AI Real-Time Visual Translator
+AI Real-Time Visual Translator
 
 A Computer Vision pipeline that detects text from a live webcam feed, translates it into a target language (including non-Latin scripts like Hindi/Japanese), and overlays the translation in Augmented Reality (AR) style.
 
 Core Concept: Input (Video) → OCR (Tesseract) → NLP (Translation) → Rendering (Pillow)
-🚀 Features
+ Features
 
     Real-Time Detection: Scans video feed for text using optical character recognition.
 
